@@ -1,0 +1,1 @@
+function App(){return <h1>Lead Qualification System</h1>} export default App;
