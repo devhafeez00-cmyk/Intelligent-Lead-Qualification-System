@@ -8,9 +8,12 @@ class Settings(BaseSettings):
 
     ALGORITHM: str
 
+    OPENAI_API_KEY: str
+
     ACCESS_TOKEN_EXPIRE_MINUTES: int
 
     class Config:
         env_file = ".env"
 
 settings = Settings()
+
